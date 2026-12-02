@@ -10,7 +10,7 @@ timeout /t 2 /nobreak >nul
 
 echo [2/3] Starting Java Spring Boot Backend...
 cd backend
-start "Nexus Backend" cmd /k "title Nexus Backend (DO NOT CLOSE) && mvn spring-boot:run"
+start "Nexus Backend" cmd /k "title Nexus Backend (DO NOT CLOSE) && set JAVA_HOME=C:\Program Files\Java\jdk-23&& set PATH=%JAVA_HOME%\bin;%PATH%&& mvn spring-boot:run"
 cd ..
 
 echo [3/3] Starting React Frontend...
