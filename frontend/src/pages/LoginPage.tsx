@@ -44,8 +44,8 @@ export default function LoginPage() {
         .login-wrapper {
           width: 100vw;
           height: 100vh;
-          background: #f5f7fa;
-          color: #1e293b;
+          background: #050506;
+          color: #fff;
           font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
           display: flex;
           align-items: center;
@@ -61,16 +61,15 @@ export default function LoginPage() {
           display: grid;
           grid-template-columns: 55% 45%;
           overflow: hidden;
-          background: #ffffff;
-          border: 1px solid #e2e8f0;
-          box-shadow: 0 20px 40px -10px rgba(0,0,0,0.1);
+          background: #080809;
+          border: none;
         }
         .login-wrapper .left {
           position: relative;
           overflow: hidden;
-          background: radial-gradient(520px 420px at 47% 63%, rgba(37,99,235,.08), transparent 68%),
-                      radial-gradient(380px 300px at 20% 74%, rgba(59,130,246,.05), transparent 70%),
-                      linear-gradient(125deg, #f8fafc, #f1f5f9 45%, #e2e8f0);
+          background: radial-gradient(520px 420px at 47% 63%, rgba(122,22,43,.16), transparent 68%),
+                      radial-gradient(380px 300px at 20% 74%, rgba(70,18,35,.11), transparent 70%),
+                      linear-gradient(125deg, #0a0a0b, #0a090a 45%, #080809);
         }
         .login-wrapper .left:before {
           content: "";
@@ -80,7 +79,7 @@ export default function LoginPage() {
           left: 5%;
           top: 18%;
           border-radius: 50%;
-          background: radial-gradient(circle, rgba(37,99,235,.04), rgba(37,99,235,.015) 32%, transparent 70%);
+          background: radial-gradient(circle, rgba(255,42,82,.065), rgba(255,42,82,.025) 32%, transparent 70%);
           filter: blur(28px);
           animation: atmo 9s ease-in-out infinite alternate;
         }
@@ -91,7 +90,7 @@ export default function LoginPage() {
           right: 0;
           bottom: 0;
           height: 48%;
-          background: linear-gradient(to top, rgba(255,255,255,.6), transparent);
+          background: linear-gradient(to top, rgba(0,0,0,.36), transparent);
           pointer-events: none;
           z-index: 10;
         }
@@ -116,8 +115,8 @@ export default function LoginPage() {
           display: flex;
           align-items: center;
           justify-content: center;
-          background: linear-gradient(145deg, #60a5fa, #3b82f6, #2563eb);
-          box-shadow: 0 4px 16px rgba(37,99,235,.26);
+          background: linear-gradient(145deg, #ff6985, #ff3c61, #e92b50);
+          box-shadow: 0 4px 16px rgba(255,49,85,.26);
           animation: logo 4s ease-in-out infinite;
         }
         .login-wrapper .logo svg {
@@ -127,10 +126,9 @@ export default function LoginPage() {
           font-size: 15px;
           font-weight: 650;
           letter-spacing: -.35px;
-          color: #0f172a;
         }
         @keyframes logo {
-          50% { box-shadow: 0 5px 28px rgba(37,99,235,.42); }
+          50% { box-shadow: 0 5px 28px rgba(255,49,85,.42); }
         }
 
         .login-wrapper .scene {
@@ -150,7 +148,7 @@ export default function LoginPage() {
           left: 62px;
           top: 30px;
           border-radius: 50%;
-          background: radial-gradient(ellipse, rgba(37,99,235,.05), rgba(37,99,235,.015) 35%, transparent 72%);
+          background: radial-gradient(ellipse, rgba(255,45,82,.075), rgba(255,45,82,.025) 35%, transparent 72%);
           filter: blur(25px);
           animation: aura 7s ease-in-out infinite alternate;
         }
@@ -163,9 +161,9 @@ export default function LoginPage() {
           position: absolute;
           overflow: hidden;
           border-radius: 11px;
-          background: linear-gradient(145deg, rgba(255,255,255,.9), rgba(248,250,252,.85));
-          border: 1px solid rgba(226,232,240,.8);
-          box-shadow: 0 24px 60px rgba(0,0,0,.08), 0 4px 12px rgba(0,0,0,.04), inset 0 1px rgba(255,255,255,.5);
+          background: linear-gradient(145deg, rgba(31,31,34,.82), rgba(22,22,24,.76));
+          border: 1px solid rgba(255,255,255,.035);
+          box-shadow: 0 24px 60px rgba(0,0,0,.34), 0 4px 12px rgba(0,0,0,.18), inset 0 1px rgba(255,255,255,.025);
           backdrop-filter: blur(14px);
           transform-style: preserve-3d;
         }
@@ -176,7 +174,7 @@ export default function LoginPage() {
           top: 0;
           width: 100%;
           height: 1px;
-          background: linear-gradient(90deg, transparent, rgba(255,255,255,.8), transparent);
+          background: linear-gradient(90deg, transparent, rgba(255,255,255,.055), transparent);
         }
         .login-wrapper .message-a {
           width: 286px;
@@ -196,7 +194,7 @@ export default function LoginPage() {
           width: 27px;
           height: 27px;
           border-radius: 50%;
-          background: radial-gradient(circle at 40% 35%, #e2e8f0, #cbd5e1);
+          background: radial-gradient(circle at 40% 35%, #48484d, #303035);
           display: flex;
           align-items: center;
           justify-content: center;
@@ -218,11 +216,11 @@ export default function LoginPage() {
         .login-wrapper .msg-name {
           font-size: 8px;
           font-weight: 650;
-          color: #334155;
+          color: #d6d6d8;
         }
         .login-wrapper .msg-time {
           font-size: 6px;
-          color: #94a3b8;
+          color: #69696e;
         }
         .login-wrapper .line {
           position: relative;
@@ -230,7 +228,7 @@ export default function LoginPage() {
           height: 5px;
           margin-top: 9px;
           border-radius: 20px;
-          background: #e2e8f0;
+          background: #35353a;
         }
         .login-wrapper .line:after {
           content: "";
@@ -239,7 +237,7 @@ export default function LoginPage() {
           left: -60px;
           width: 60px;
           height: 100%;
-          background: linear-gradient(90deg, transparent, rgba(255,255,255,.6), transparent);
+          background: linear-gradient(90deg, transparent, rgba(255,255,255,.06), transparent);
           animation: scan 3.8s linear infinite;
         }
         .login-wrapper .line.two {
@@ -255,9 +253,9 @@ export default function LoginPage() {
           height: 65px;
           left: 188px;
           top: 120px;
-          background: linear-gradient(145deg, rgba(219,234,254,.7), rgba(191,219,254,.6));
-          border-color: rgba(96,165,250,.3);
-          box-shadow: 0 25px 60px rgba(0,0,0,.06), 0 8px 35px rgba(37,99,235,.06), inset 0 1px rgba(255,255,255,.6);
+          background: linear-gradient(145deg, rgba(72,19,31,.56), rgba(45,16,25,.49));
+          border-color: rgba(255,61,97,.18);
+          box-shadow: 0 25px 60px rgba(0,0,0,.35), 0 8px 35px rgba(99,20,39,.09), inset 0 1px rgba(255,120,140,.025);
           animation: m2 5s cubic-bezier(.45,.05,.55,.95) infinite;
         }
         @keyframes m2 {
@@ -271,7 +269,7 @@ export default function LoginPage() {
           height: 70px;
           right: -30px;
           top: -20px;
-          background: radial-gradient(ellipse, rgba(59,130,246,.05), transparent 70%);
+          background: radial-gradient(ellipse, rgba(255,43,83,.07), transparent 70%);
           filter: blur(15px);
         }
         .login-wrapper .reply-top {
@@ -283,11 +281,11 @@ export default function LoginPage() {
           z-index: 2;
         }
         .login-wrapper .reply-top span:first-child {
-          color: #64748b;
+          color: #777177;
           font-size: 6px;
         }
         .login-wrapper .reply-top span:last-child {
-          color: #1d4ed8;
+          color: #d7aeb7;
           font-size: 8px;
           font-weight: 650;
         }
@@ -296,7 +294,7 @@ export default function LoginPage() {
           right: 13px;
           height: 5px;
           border-radius: 20px;
-          background: linear-gradient(90deg, #60a5fa, #3b82f6);
+          background: linear-gradient(90deg, #853047, #a63b53);
           overflow: hidden;
         }
         .login-wrapper .reply-line:after {
@@ -305,7 +303,7 @@ export default function LoginPage() {
           width: 45px;
           height: 100%;
           left: -50px;
-          background: linear-gradient(90deg, transparent, rgba(255,255,255,.4), transparent);
+          background: linear-gradient(90deg, transparent, rgba(255,140,160,.18), transparent);
           animation: scan2 3.5s linear infinite;
         }
         .login-wrapper .reply-line.one {
@@ -330,9 +328,9 @@ export default function LoginPage() {
           align-items: center;
           padding: 8px 11px;
           border-radius: 10px;
-          background: linear-gradient(145deg, rgba(255,255,255,.95), rgba(248,250,252,.92));
-          border: 1px solid #e2e8f0;
-          box-shadow: 0 22px 45px rgba(0,0,0,.08), inset 0 1px rgba(255,255,255,.6);
+          background: linear-gradient(145deg, rgba(28,29,31,.94), rgba(21,22,24,.91));
+          border: 1px solid #292a2d;
+          box-shadow: 0 22px 45px rgba(0,0,0,.34), inset 0 1px rgba(255,255,255,.02);
           animation: asset 4.7s ease-in-out infinite;
         }
         @keyframes asset {
@@ -346,8 +344,8 @@ export default function LoginPage() {
           display: flex;
           align-items: center;
           justify-content: center;
-          color: #10b981;
-          background: radial-gradient(circle, #d1fae5, #a7f3d0);
+          color: #1fc091;
+          background: radial-gradient(circle, #0b4a3b, #07372d);
           flex-shrink: 0;
         }
         .login-wrapper .check:after {
@@ -355,7 +353,7 @@ export default function LoginPage() {
           position: absolute;
           inset: -4px;
           border-radius: 50%;
-          border: 1px solid rgba(16,185,129,.2);
+          border: 1px solid rgba(32,189,145,.15);
           animation: pulse 2.8s ease-out infinite;
         }
         .login-wrapper .check svg {
@@ -368,13 +366,13 @@ export default function LoginPage() {
           margin-left: 8px;
         }
         .login-wrapper .assets-title {
-          color: #334155;
+          color: #d1d1d3;
           font-size: 8px;
           font-weight: 650;
         }
         .login-wrapper .assets-sub {
           margin-top: 2px;
-          color: #64748b;
+          color: #737379;
           font-size: 6px;
         }
 
@@ -383,8 +381,8 @@ export default function LoginPage() {
           width: 2px;
           height: 2px;
           border-radius: 50%;
-          background: rgba(59,130,246,.5);
-          box-shadow: 0 0 8px rgba(37,99,235,.3);
+          background: rgba(255,83,112,.42);
+          box-shadow: 0 0 8px rgba(255,50,85,.25);
           animation: particle 5s ease-in-out infinite;
         }
         .login-wrapper .p1 { left: 92px; top: 100px; }
@@ -392,16 +390,16 @@ export default function LoginPage() {
         .login-wrapper .p3 { left: 460px; top: 178px; animation-delay: -2s; }
         .login-wrapper .p4 { left: 145px; top: 242px; animation-delay: -4s; }
         @keyframes particle {
-          0%, 100% { opacity: .15; transform: translateY(10px) scale(.7); }
-          50% { opacity: .8; transform: translate(5px,-18px) scale(1.2); }
+          0%, 100% { opacity: .08; transform: translateY(10px) scale(.7); }
+          50% { opacity: .7; transform: translate(5px,-18px) scale(1.2); }
         }
 
         .login-wrapper .connection {
           position: absolute;
           height: 1px;
           transform-origin: left center;
-          background: linear-gradient(90deg, transparent, rgba(59,130,246,.2), transparent);
-          opacity: .6;
+          background: linear-gradient(90deg, transparent, rgba(255,61,97,.12), transparent);
+          opacity: .45;
           animation: conn 4s ease-in-out infinite;
         }
         .login-wrapper .connection.one {
@@ -417,7 +415,7 @@ export default function LoginPage() {
           transform: rotate(-20deg);
         }
         @keyframes conn {
-          50% { opacity: .7; }
+          50% { opacity: .42; }
         }
 
         .login-wrapper .hero {
@@ -432,23 +430,22 @@ export default function LoginPage() {
           line-height: .98;
           letter-spacing: -3px;
           font-weight: 760;
-          color: #0f172a;
         }
         .login-wrapper .hero h1 span {
           display: block;
-          color: #64748b;
+          color: #77777e;
         }
         .login-wrapper .hero p {
           width: 330px;
           margin-top: 16px;
-          color: #475569;
+          color: #99999f;
           font-size: 12px;
           line-height: 1.65;
         }
 
         /* right */
         .login-wrapper .right {
-          background: #ffffff;
+          background: #09090a;
           display: flex;
           align-items: center;
           justify-content: center;
@@ -462,11 +459,10 @@ export default function LoginPage() {
         .login-wrapper .login-head h2 {
           font-size: 21px;
           letter-spacing: -.75px;
-          color: #0f172a;
         }
         .login-wrapper .login-head p {
           margin-top: 6px;
-          color: #64748b;
+          color: #85858a;
           font-size: 9px;
         }
         .login-wrapper .field {
@@ -480,28 +476,22 @@ export default function LoginPage() {
           width: 11px;
           height: 11px;
           transform: translateY(-50%);
-          color: #94a3b8;
+          color: #606066;
           pointer-events: none;
         }
         .login-wrapper .field input {
           width: 100%;
           height: 38px;
-          border: 1px solid #e2e8f0;
+          border: 1px solid #222226;
           border-radius: 9px;
-          background: #f8fafc;
-          color: #1e293b;
+          background: #18181b;
+          color: #eee;
           padding: 0 35px;
           font-size: 9px;
           outline: none;
-          transition: border-color 0.2s, box-shadow 0.2s;
-        }
-        .login-wrapper .field input:focus {
-          border-color: #3b82f6;
-          box-shadow: 0 0 0 3px rgba(59,130,246,0.1);
-          background: #ffffff;
         }
         .login-wrapper .field input::placeholder {
-          color: #94a3b8;
+          color: #68686d;
         }
         .login-wrapper .eye {
           right: 10px !important;
@@ -509,7 +499,7 @@ export default function LoginPage() {
           width: 12px !important;
           height: 12px !important;
           cursor: pointer;
-          color: #94a3b8;
+          color: #626268;
           pointer-events: auto !important;
         }
         .login-wrapper .options {
@@ -518,7 +508,7 @@ export default function LoginPage() {
           display: flex;
           align-items: center;
           justify-content: space-between;
-          color: #64748b;
+          color: #6e6e74;
           font-size: 7px;
         }
         .login-wrapper .remember {
@@ -530,17 +520,12 @@ export default function LoginPage() {
           appearance: none;
           width: 12px;
           height: 12px;
-          border: 1px solid #cbd5e1;
-          border-radius: 3px;
-          background: #ffffff;
-          cursor: pointer;
-        }
-        .login-wrapper .remember input:checked {
-          background: #2563eb;
-          border-color: #2563eb;
+          border: 1px solid #343439;
+          border-radius: 2px;
+          background: #141416;
         }
         .login-wrapper .recovery {
-          color: #64748b;
+          color: #717177;
           text-decoration: none;
         }
         .login-wrapper .primary {
@@ -548,16 +533,12 @@ export default function LoginPage() {
           height: 32px;
           border: 0;
           border-radius: 8px;
-          background: #2563eb;
+          background: #ff3d61;
           color: #fff;
           font-size: 8px;
           font-weight: 650;
           cursor: pointer;
-          box-shadow: 0 4px 12px rgba(37,99,235,.2);
-          transition: background 0.2s;
-        }
-        .login-wrapper .primary:hover {
-          background: #1d4ed8;
+          box-shadow: 0 6px 18px rgba(255,61,97,.13);
         }
         .login-wrapper .primary:disabled {
           opacity: 0.7;
@@ -574,28 +555,24 @@ export default function LoginPage() {
           content: "";
           height: 1px;
           flex: 1;
-          background: #e2e8f0;
+          background: #1d1d20;
         }
         .login-wrapper .divider span {
-          color: #94a3b8;
+          color: #4d4d52;
           font-size: 7px;
         }
         .login-wrapper .social {
           width: 100%;
           height: 32px;
           margin-bottom: 8px;
-          border: 1px solid #e2e8f0;
+          border: 1px solid #202024;
           border-radius: 7px;
-          background: #ffffff;
-          color: #475569;
+          background: #111113;
+          color: #d0d0d3;
           font-size: 8px;
           cursor: pointer;
           position: relative;
           letter-spacing: -.05px;
-          transition: background 0.2s;
-        }
-        .login-wrapper .social:hover {
-          background: #f8fafc;
         }
         .login-wrapper .social-icon {
           position: absolute;
@@ -611,22 +588,21 @@ export default function LoginPage() {
         .login-wrapper .github-logo {
           width: 12px;
           height: 12px;
-          color: #0f172a;
+          color: #d7d7d9;
         }
         .login-wrapper .provision {
           text-align: center;
           margin-top: 20px;
-          color: #64748b;
+          color: #5b5b61;
           font-size: 7px;
         }
         .login-wrapper .provision button {
           background: none;
           border: none;
-          color: #2563eb;
+          color: #ff4667;
           text-decoration: none;
           cursor: pointer;
           font-family: inherit;
-          font-weight: 600;
         }
         .login-wrapper .provision button:hover {
           text-decoration: underline;
@@ -639,8 +615,6 @@ export default function LoginPage() {
             height: auto;
             min-height: 100vh;
             border: 0;
-            border-radius: 0;
-            box-shadow: none;
           }
           .login-wrapper .left {
             height: 430px;

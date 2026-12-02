@@ -215,9 +215,9 @@ export default function ChatPage() {
           margin: 0;
           width: 100vw;
           height: 100vh;
-          background: #f5f7fa;
+          background: #030405;
           font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-          color: #1a1d23;
+          color: #e9edf2;
           display: flex;
           align-items: center;
           justify-content: center;
@@ -233,28 +233,28 @@ export default function ChatPage() {
           min-height: 560px;
           border: none;
           border-radius: 0;
-          background: #ffffff;
+          background: #08090b;
           overflow: hidden;
           display: grid;
           grid-template-columns: 307px minmax(0, 1fr);
         }
         .chat-wrapper .sidebar {
-          background: #f8f9fb;
-          border-right: 1px solid #e5e7ec;
+          background: #0c0d10;
+          border-right: 1px solid #181b20;
           display: flex;
           flex-direction: column;
         }
         .chat-wrapper .search {
           height: 35px;
           margin: 18px 21px 19px;
-          border: 1px solid #e0e4ea;
+          border: 1px solid #262a30;
           border-radius: 11px;
-          background: #eef0f4;
+          background: #17191d;
           display: flex;
           align-items: center;
           gap: 8px;
           padding: 0 11px;
-          color: #94a3b8;
+          color: #666b73;
           font-size: 12px;
           cursor: pointer;
         }
@@ -275,17 +275,17 @@ export default function ChatPage() {
           align-items: center;
           gap: 11px;
           position: relative;
-          color: #64748b;
+          color: #a7abb2;
           cursor: pointer;
           margin-bottom: 4px;
         }
         .chat-wrapper .chat:hover {
-          background: #eef1f5;
+          background: rgba(16, 28, 37, 0.5);
         }
         .chat-wrapper .chat.active {
-          background: #eff6ff;
-          border: 1px solid #bfdbfe;
-          color: #1e293b;
+          background: #101c25;
+          border: 1px solid #06425b;
+          color: #eef4f7;
         }
         .chat-wrapper .chat.active:before {
           content: "";
@@ -294,7 +294,7 @@ export default function ChatPage() {
           top: 13px;
           bottom: 13px;
           width: 4px;
-          background: #2563eb;
+          background: #16b5e9;
           border-radius: 0 4px 4px 0;
         }
         .chat-wrapper .avatar {
@@ -307,19 +307,18 @@ export default function ChatPage() {
           font-size: 10px;
           font-weight: 700;
           color: white;
-          background: linear-gradient(135deg, #6366f1, #3b82f6);
-          border: 2px solid #ffffff;
-          box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+          background: linear-gradient(135deg, #7a8dff, #3bc9ec);
+          border: 1px solid #222b36;
         }
-        .chat-wrapper .avatar.dark { background: linear-gradient(135deg, #8b5cf6, #6366f1); }
-        .chat-wrapper .avatar.photo { background: linear-gradient(135deg, #f97316, #ef4444); }
+        .chat-wrapper .avatar.dark { background: #2b2e33; }
+        .chat-wrapper .avatar.photo { background: linear-gradient(135deg, #754e2f, #171b20); }
         .chat-wrapper .chattext { min-width: 0; flex: 1; }
-        .chat-wrapper .chatname { font-size: 12px; font-weight: 700; color: #1e293b; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-        .chat-wrapper .preview { font-size: 11px; color: #94a3b8; margin-top: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-        .chat-wrapper .time { font-size: 9px; color: #94a3b8; align-self: flex-start; margin-top: 4px; }
+        .chat-wrapper .chatname { font-size: 12px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .chat-wrapper .preview { font-size: 11px; color: #6d727a; margin-top: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .chat-wrapper .time { font-size: 9px; color: #6d727a; align-self: flex-start; margin-top: 4px; }
         .chat-wrapper .me {
           margin-top: auto;
-          border-top: 1px solid #e5e7ec;
+          border-top: 1px solid #171a1e;
           height: 66px;
           padding: 10px 18px;
           display: flex;
@@ -329,12 +328,11 @@ export default function ChatPage() {
         .chat-wrapper .me .avatar {
           width: 35px;
           height: 35px;
-          background: linear-gradient(135deg, #2563eb, #7c3aed);
+          background: linear-gradient(135deg, #e1d7c8, #56758c);
         }
-        .chat-wrapper .mename { font-size: 12px; font-weight: 700; color: #1e293b; }
-        .chat-wrapper .role { font-size: 10px; color: #94a3b8; margin-top: 3px; }
-        .chat-wrapper .gear { margin-left: auto; color: #94a3b8; cursor: pointer; }
-        .chat-wrapper .gear:hover { color: #64748b; }
+        .chat-wrapper .mename { font-size: 12px; font-weight: 700; }
+        .chat-wrapper .role { font-size: 10px; color: #777c84; margin-top: 3px; }
+        .chat-wrapper .gear { margin-left: auto; color: #71767e; cursor: pointer; }
         .chat-wrapper .gear svg { width: 15px; }
 
         .chat-wrapper .main {
@@ -342,53 +340,50 @@ export default function ChatPage() {
           min-height: 0;
           display: grid;
           grid-template-rows: 72px minmax(0, 1fr) 72px;
-          background: #ffffff;
+          background: #070809;
         }
         .chat-wrapper .header {
-          border-bottom: 1px solid #e5e7ec;
+          border-bottom: 1px solid #181b20;
           padding: 0 21px;
           display: flex;
           align-items: center;
           justify-content: space-between;
         }
-        .chat-wrapper .title { font-size: 18px; font-weight: 750; letter-spacing: -.5px; color: #0f172a; }
-        .chat-wrapper .meta { font-size: 11px; color: #94a3b8; margin-top: 6px; }
+        .chat-wrapper .title { font-size: 18px; font-weight: 750; letter-spacing: -.5px; }
+        .chat-wrapper .meta { font-size: 11px; color: #70757d; margin-top: 6px; }
         .chat-wrapper .internal {
           font-size: 10px;
-          color: #64748b;
-          border: 1px solid #e0e4ea;
-          background: #f0f2f5;
+          color: #7c8189;
+          border: 1px solid #30343a;
+          background: #17191d;
           border-radius: 15px;
           padding: 6px 10px;
           margin-left: 8px;
         }
         .chat-wrapper .headleft { display: flex; align-items: center; }
-        .chat-wrapper .actions { display: flex; gap: 18px; color: #94a3b8; align-items: center; }
+        .chat-wrapper .actions { display: flex; gap: 18px; color: #7c8188; align-items: center; }
         .chat-wrapper .actions svg { width: 16px; cursor: pointer; }
-        .chat-wrapper .actions svg:hover { color: #64748b; }
         .chat-wrapper .split {
           width: 36px;
           height: 36px;
-          border: 1px solid #e0e4ea;
-          background: #f5f7fa;
+          border: 1px solid #343940;
+          background: #17191d;
           border-radius: 11px;
           display: grid;
           place-items: center;
           cursor: pointer;
         }
-        .chat-wrapper .split:hover { background: #eef0f4; }
         .chat-wrapper .messages {
           padding: 39px 29px 18px;
           overflow: auto;
           position: relative;
           min-height: 0;
           scrollbar-width: none;
-          background: #fafbfc;
         }
         .chat-wrapper .messages::-webkit-scrollbar { display: none; }
         .chat-wrapper .day {
           height: 1px;
-          background: #e5e7ec;
+          background: #111419;
           position: relative;
           margin-bottom: 45px;
         }
@@ -396,9 +391,9 @@ export default function ChatPage() {
           position: absolute;
           left: 50%;
           transform: translate(-50%, -50%);
-          background: #fafbfc;
+          background: #070809;
           padding: 0 14px;
-          color: #94a3b8;
+          color: #454a52;
           font-size: 10px;
         }
         .chat-wrapper .msg {
@@ -429,17 +424,17 @@ export default function ChatPage() {
         .chat-wrapper .msg.me-msg .meta2 {
           flex-direction: row-reverse;
         }
-        .chat-wrapper .name { font-size: 12px; font-weight: 700; color: #334155; }
-        .chat-wrapper .tm { font-size: 10px; color: #94a3b8; }
+        .chat-wrapper .name { font-size: 12px; font-weight: 700; }
+        .chat-wrapper .tm { font-size: 10px; color: #666b73; }
         .chat-wrapper .bubble {
-          background: #f0f2f5;
-          border: 1px solid #e0e4ea;
+          background: #111316;
+          border: 1px solid #20242a;
           border-radius: 13px;
           padding: 15px 14px;
           font-size: 12px;
           line-height: 1.55;
-          color: #334155;
-          box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+          color: #d2d6db;
+          box-shadow: inset 0 1px rgba(255,255,255,.015);
           overflow-wrap: anywhere;
           position: relative;
         }
@@ -454,11 +449,11 @@ export default function ChatPage() {
           transform: translateY(-50%);
           display: flex;
           gap: 4px;
-          background: #ffffff;
-          border: 1px solid #e2e8f0;
+          background: #14171c;
+          border: 1px solid #262b33;
           border-radius: 20px;
           padding: 4px 8px;
-          box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+          box-shadow: 0 6px 18px rgba(0,0,0,0.45);
           opacity: 0;
           pointer-events: none;
           transition: opacity 0.2s;
@@ -490,33 +485,33 @@ export default function ChatPage() {
           display: inline-flex;
           align-items: center;
           gap: 4px;
-          background: #f8fafc;
-          border: 1px solid #e2e8f0;
+          background: #12151a;
+          border: 1px solid #232830;
           border-radius: 12px;
           padding: 2px 6px;
           font-size: 11px;
-          color: #475569;
+          color: #b8bec7;
           cursor: pointer;
           user-select: none;
         }
         .chat-wrapper .reaction-badge.reacted {
-          background: #eff6ff;
-          border-color: #bfdbfe;
-          color: #1d4ed8;
+          background: #061c25;
+          border-color: #06455a;
+          color: #16b5e9;
         }
         .chat-wrapper .msg.me-msg .bubble {
-          background: #2563eb;
-          border: 1px solid #3b82f6;
-          color: #ffffff;
-          box-shadow: 0 4px 14px rgba(37,99,235,0.18);
+          background: #061c25;
+          border: 1px solid #06455a;
+          color: #d5e7ec;
+          box-shadow: 0 8px 28px rgba(0,105,145,.09);
         }
         .chat-wrapper .replyref {
           height: 50px;
-          background: #f5f7fa;
-          border: 1px solid #e0e4ea;
+          background: #121417;
+          border: 1px solid #20252a;
           border-radius: 10px 10px 3px 10px;
           padding: 9px 13px;
-          color: #64748b;
+          color: #666d75;
           font-size: 10px;
           cursor: pointer;
           margin-bottom: 5px;
@@ -524,7 +519,7 @@ export default function ChatPage() {
         }
         .chat-wrapper .replyref strong {
           display: block;
-          color: #2563eb;
+          color: #10a8dc;
           font-size: 10px;
           margin-bottom: 5px;
         }
@@ -532,15 +527,15 @@ export default function ChatPage() {
           display: flex;
           align-items: center;
           gap: 13px;
-          color: #94a3b8;
+          color: #4f555d;
           font-size: 10px;
           margin-top: 2px;
           padding-left: 0;
         }
         .chat-wrapper .typing .mini { width: 20px; height: 20px; }
         .chat-wrapper .dots {
-          background: #eef0f4;
-          border: 1px solid #e0e4ea;
+          background: #111419;
+          border: 1px solid #1d2126;
           border-radius: 10px;
           padding: 5px 10px;
           display: flex;
@@ -549,7 +544,7 @@ export default function ChatPage() {
         .chat-wrapper .dots i {
           width: 3px;
           height: 3px;
-          background: #94a3b8;
+          background: #70757c;
           border-radius: 50%;
           animation: dot 1.2s infinite;
         }
@@ -559,12 +554,12 @@ export default function ChatPage() {
           50% { transform: translateY(-2px); opacity: .5; }
         }
         .chat-wrapper .composer {
-          border-top: 1px solid #e5e7ec;
+          border-top: 1px solid #15181d;
           padding: 11px 28px;
           min-width: 0;
           position: relative;
           z-index: 5;
-          background: #ffffff;
+          background: #070809;
         }
         .chat-wrapper .messages-inner {
           max-width: 1000px;
@@ -581,55 +576,47 @@ export default function ChatPage() {
         }
         .chat-wrapper .input {
           height: 55px;
-          border: 1px solid #e0e4ea;
+          border: 1px solid #22262c;
           border-radius: 17px;
-          background: #f5f7fa;
+          background: #0b0d10;
           display: flex;
           align-items: center;
           flex: 1;
           padding: 0 16px;
-          color: #94a3b8;
+          color: #555b64;
           font-size: 12px;
-        }
-        .chat-wrapper .input:focus-within {
-          border-color: #2563eb;
-          box-shadow: 0 0 0 3px rgba(37,99,235,0.08);
         }
         .chat-wrapper .input input {
           background: transparent;
           border: none;
           outline: none;
-          color: #1e293b;
+          color: #d2d6db;
           width: 100%;
         }
         .chat-wrapper .input input::placeholder {
-          color: #94a3b8;
+          color: #555b64;
         }
         .chat-wrapper .plus {
           font-size: 25px;
-          color: #94a3b8;
+          color: #777d84;
           margin-right: 18px;
           font-weight: 300;
           cursor: pointer;
         }
-        .chat-wrapper .plus:hover { color: #64748b; }
         .chat-wrapper .send {
           width: 38px;
           height: 38px;
           border: 0;
           border-radius: 11px;
-          background: #2563eb;
+          background: #11a9df;
           color: white;
           display: grid;
           place-items: center;
-          box-shadow: 0 2px 10px rgba(37,99,235,0.25);
+          box-shadow: 0 0 22px rgba(17,169,223,.25);
           cursor: pointer;
         }
-        .chat-wrapper .send:hover {
-          background: #1d4ed8;
-        }
         .chat-wrapper .send:disabled {
-          opacity: 0.4;
+          opacity: 0.5;
           cursor: not-allowed;
         }
         .chat-wrapper .send svg { width: 18px; }
@@ -711,7 +698,7 @@ export default function ChatPage() {
                   </div>
                   <div>
                     {c.lastMessage && (
-                      <div className="time" style={c.id === activeConversationId ? { color: '#2563eb' } : {}}>
+                      <div className="time" style={c.id === activeConversationId ? { color: '#16b7e8' } : {}}>
                         {formatTimeStr(c.lastMessage.createdAt)}
                       </div>
                     )}
@@ -781,7 +768,7 @@ export default function ChatPage() {
                         <div className="avatar">{getInitials(msg.sender?.username)}</div>
                         <div className="body">
                           <div className="meta2">
-                            <span className="name" style={isMe ? { color: '#2563eb' } : {}}>{msg.sender?.username}</span>
+                            <span className="name" style={isMe ? { color: '#15b8eb' } : {}}>{msg.sender?.username}</span>
                             <span className="tm">{formatTimeStr(msg.createdAt)}</span>
                           </div>
                           
@@ -799,7 +786,7 @@ export default function ChatPage() {
                                   {msg.fileUrl.match(/\.(jpeg|jpg|gif|png)$/i) ? (
                                     <img src={msg.fileUrl} alt="attachment" style={{ maxWidth: '100%', borderRadius: '8px' }} />
                                   ) : (
-                                    <a href={msg.fileUrl} target="_blank" rel="noreferrer" style={{ color: '#2563eb', textDecoration: 'underline' }}>
+                                    <a href={msg.fileUrl} target="_blank" rel="noreferrer" style={{ color: '#10a8dc', textDecoration: 'underline' }}>
                                       📎 Download Attachment
                                     </a>
                                   )}
@@ -807,11 +794,11 @@ export default function ChatPage() {
                               )}
                               {msg.content}
                             </div>
-                            
+
                             <div className="reaction-picker">
                               {['👍', '❤️', '😂', '😮', '🔥'].map(emoji => (
-                                <span 
-                                  key={emoji} 
+                                <span
+                                  key={emoji}
                                   className="reaction-btn"
                                   onClick={() => {
                                     chatApi.toggleReaction(msg.id, emoji).catch(console.error);
@@ -821,14 +808,14 @@ export default function ChatPage() {
                                 </span>
                               ))}
                             </div>
-                            
+
                             {msg.reactions && msg.reactions.length > 0 && (
                               <div className="reactions-row">
                                 {msg.reactions.map(r => {
                                   const hasReacted = user && r.userIds.includes(user.id);
                                   return (
-                                    <div 
-                                      key={r.emoji} 
+                                    <div
+                                      key={r.emoji}
                                       className={`reaction-badge ${hasReacted ? 'reacted' : ''}`}
                                       onClick={() => {
                                         chatApi.toggleReaction(msg.id, r.emoji).catch(console.error);
@@ -919,7 +906,7 @@ export default function ChatPage() {
                 </footer>
               </>
             )})() : (
-              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', height: '100%', color: '#94a3b8' }}>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', height: '100%', color: '#454a52' }}>
                 Select a conversation to start messaging
               </div>
             )}
